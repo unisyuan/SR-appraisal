@@ -1224,7 +1224,6 @@ const SLIDES = [
  {id:'funnel',section:'結果圖解',type:'funnel',title:'漏斗圖可以提醒什麼？',lead:'小型研究的效果比較分散；不對稱的原因需要進一步調查。',source:'missing',note:'此為示意散點，非真實研究及統計檢定結果。中央線代表合併效果，兩側斜線依合併效果 ±1.96×各研究標準誤呈現 95% 偽信賴界限。這是研究點的預期分布範圍，不是合併效果本身的信賴區間。漏斗圖不對稱可能涉及發表偏差，也可能來自臨床差異、方法或偶然。通常至少 10 項研究才考慮不對稱檢定。'},
  {"id": "chapter-appraisal-tools", "section": "工具總覽", "type": "chaptertransition", "step": "課程重點 03", "mark": "03", "title": "常見 SR 評讀工具\n與運用方式", "lead": "把問題、文章證據與判定理由連在一起。", "topics": ["CEBM", "CASP", "AMSTAR 2 與文獻實作"]},
  {id:'choose-tool',section:'工具總覽',type:'comparison',title:'CEBM、CASP、AMSTAR 2 比較',lead:'依評讀目的選工具，保留各自的題目、判定規則與輸出。',note:'本頁是教學選用建議，並非聲稱三工具的適用情境互斥。不可依 Yes 數目比較品質或互換總分。'},
- ORGANIZER_WORKFLOW,
  {id:'cebm-intro',section:'CEBM',type:'toolintro',tool:'CEBM',title:'CEBM：有效性與結果',lead:'把五個方法學問題，連到論文裡的具體位置。',note:'保留 2010 worksheet 的架構。後續結果閱讀是 Step 2，不將本地應用虛列為原表正式第三步。'},
  ...CEBM.map(q=>({id:'cebm-'+q.n,section:'CEBM',type:'question',tool:'CEBM',q,title:q.q,source:'cebm'})),
  {id:'cebm-results',section:'CEBM',type:'cebmresults',title:'CEBM Step 2：結果怎麼呈現？',lead:'從合併效果、精確度與異質性，回到問題的答案。',source:'cebm',note:'補充效果量與信賴區間。舊 worksheet 的統計簡化說明需搭配新版 Cochrane Handbook，勿把 Cochran\'s Q 檢定陰性等同研究完全一致。'},
